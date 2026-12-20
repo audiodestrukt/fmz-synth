@@ -1,0 +1,924 @@
+http：//www.yunthinker.com   QQ：371116160                                AC7916A Datasheet
+
+
+
+
+               AC7916A Datasheet
+
+
+           Zhuhai Jieli Technology Co.,LTD
+                                                               Version：V1.0
+
+                                                               Date：2021.09.03
+
+
+
+
+           Copyright © Zhuhai Jieli Technology Co.,LTD. All rights reserved.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+                                                 AC7916A Features
+
+High performance 32-bit RISC CPU                                                       Quadrate decoder
+       Double core RISC 32-bit CPU(Support FPU)                                        Watchdog
+       24KB D-Cache 6 way, 32KB I-Cache 8way                                           Two Crystal Oscillator
+       DC-320MHz operation                                                             Two channel 16-bit DAC with headphone
+       128 Vectored interrupts                                                         amplifier
+       Four Levels interrupt priority                                                  Four channels Audio 16-bit ADC
+                                                                                       Four channels MIC amplifier
+Image Signal Processor                                                                 Four channels analog MUX
+       Support DVP and BT656 interface timing                                          Fourteen channels 10-bit ADC
+       Support YUV422 format (Input)                                                   Power-on reset
+       Support YUV422 and YUV420 format                                                Embedded PMU support low power mode
+       (Output)
+       Support 720p@30fps input size                                           Bluetooth Feature
+                                                                                       CMOS single-chip fully-integrated radio and
+Flexible I/O                                                                           baseband
+       50 GPIO pins                                                                    Compliant with Bluetooth V5.0+BR+EDR+
+       All GPIO pins can be programmable as input                                      BLE specification
+       or output individually                                                          Bluetooth Piconet and Scatternet support
+       All GPIO pins are internal pull-up/pull-down                                    Meet class2 and class3 transmitting power
+       selectable individually                                                         requirement
+       CMOS/TTL level Schmitt triggered input                                          Support GFSK and π/4 DQPSK all paket types
+       External wake up/interrupt on all GPIOs                                         Provides +15dbm transmitting power
+                                                                                       Receiver with -93dBm sensitivity
+Peripheral Feature                                                                     Support a2dp\avctp\avdtp\avrcp\hfp\spp\smp
+       FUSB 1.1/HUSB2.0 OTG controller                                                 \att\gap\gatt\rfcomm\sdp\l2cap profile
+       Audio interface supports IIS, left adjusted,
+       right adjusted and DSP mode                                             WIFI Feature
+       Multi-function 32-bit timers, support capture                                   Support all mandatory IEEE 802.11b data
+       and PWM mode                                                                    rates of 1, 2, 5.5 and 11 Mbps, all 802.11g
+       16-bit PWM generator for motor driving                                          payload data rates of 6, 9, 12, 18, 24, 36, 48
+       16-bit active parallel port                                                     and 54 Mbps, as well as 802.11n MCS0~
+       Three full-duplex advanced UART                                                 MCS7, MCS32, 20MHz/40MHz BW, 800ns
+       Three SPI interface supports host and device                                    and 400ns guard interval.
+       mode                                                                            Support advanced 1x1 802.11n features:
+       Two SD Card Host controller                                                     Full / Half Guard Interval
+       One IIC interface supports host and device                                      Frame Aggregation
+       mode                                                                            Reduced Inter-frame Space (RIFS)
+       One SPDIF receiving interface without analog                                    Space Time Block Coding (STBC)
+       amplify                                                                         Greenfield mode
+
+                                                                           2
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+       Support WEP/WPA-PSK(TKIP/CCMP)
+       /WPA2-PSCK/AES256/AES128/SHA256
+       /SHA128
+       Support apply to AP/STA
+       Transmitter power:
+       DSSS 1M/S          17 dBm
+       MCS0               16 dBm
+       MCS7               13 dBm
+       Receiver sensitivity:
+       DSSS 1M/S           -95             dBm
+       MCS0                -92             dBm
+       MCS7                -74             dBm
+
+
+
+Packages
+       QFN76(9mm*9mm)
+
+Temperature
+       Operating temperature: -40℃ to +85℃
+       Storage temperature: -65℃ to +150℃
+
+
+
+
+                                                                           3
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+1. Pin Definition
+
+1.1 Pin Assignment
+
+
+
+
+                                  Figure 1-1 AC7916A_QFN76 Package Diagram
+
+
+
+
+                                                                           4
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+ 1.2 Pin Description
+
+                                          Table 1-1 AC7916A_QFN76 Pin Description
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+ 1           WFRF                  -                /                RF Antenna              -
+ 2       WFVDD14                  P                 /             RF Power 1.4V              -
+ 3          XOSCI                  I                /                 RF OSCI                -
+ 4         XOSCO                  O                 /                 RF OSCO                -
+ 5          IOVDD                 P                 /             IO Power 3.3V              -
+                                                                                             LCD_SYNC1_B:
+                                                                                             LCD Synchronization1(B)
+                                                                                             SENSOR0_SYNC1_B:
+                                                                                             Sensor0 Synchronization1(B)
+                                                                                             SENSOR1_SYNC1_A:
+                                                                                             Sensor1 Synchronization1(A)
+                                                                                             SD0_CLKD: SD0 Clock(D)
+                                                                                             EMI_WR: EMI Write
+                                                                                             PAP_RD_A: PAP Read(A)
+ 6           PC10                I/O        24/16/8/2.4                  GPIO
+                                                                                             SPI1_DOB: SPI1 Data Out(B)
+                                                                                             ISP_DI_B
+                                                                                             Q-decoder1
+                                                                                             UART2_RXB: Uart2 Data In(B)
+                                                                                             ADC9: ADC Channel 9
+                                                                                             TMR5CK(MCPWM)
+                                                                                             PWM3: Timer3 PWM Output
+                                                                                             TOUCH10: Touch Input Channel 10
+                                                                                             SDTAP_DATA
+                                                                                             LCD_SYNC0_B:
+                                                                                             LCD Synchronization0(B)
+                                                                                             SENSOR0_SYNC0_B:
+                                                                                             Sensor0 Synchronization0(B)
+                                                                                             SENSOR1_SYNC0_A:
+                                                                                             Sensor1 Synchronization0(A)
+                                                                                             SD0_CMDD: SD0 CMD(D)
+                                                                                             PAP_WR_A: PAP Write(A)
+ 7            PC9                I/O        24/16/8/2.4                  GPIO
+                                                                                             SPI1_CLKB: SPI1 Clock(B)
+                                                                                             ISP_CLK_B
+                                                                                             Q-decoder0
+                                                                                             UART2_TXB: Uart2 Data Out(B)
+                                                                                             ADC8: ADC Channel 8
+                                                                                             TMR4CK(MCPWM)
+                                                                                             TOUCH9: Touch Input Channel 9
+                                                                                             SDTAP_CLKA
+                                                                            5
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_CLK_B: LCD Clock(B)
+                                                                                             SENSOR0_CLK_B: Sensor0 Clock(B)
+                                                                                             SENSOR1_CLK_A: Sensor1 Clock(A)
+                                                                                             SD0_DAT0D: SD0 Data0(D)
+                                                                                             EMI_D7: EMI Data7
+ 8            PC8                I/O        24/16/8/2.4                  GPIO                PAP_D15_A: PAP Data15(A)
+                                                                                             SPI1_DIB: SPI1 Data In(B)
+                                                                                             SPDIF_B
+                                                                                             PWMCH2L(MCPWM)
+                                                                                             CAP5: Timer5 Capture
+                                                                                             TOUCH8: Touch Input Channel 8
+                                                                                             LCD_D0_B: LCD Data0(B)
+                                                                                             SENSOR0_D7_B: Sensor0 Data7(B)
+                                                                                             SENSOR1_D0_A: Sensor1 Data0(A)
+                                                                                             SD0_DAT1D: SD0 Data1(D)
+                                                                                             EMI_D6: EMI Data6
+ 9            PC7                I/O        24/16/8/2.4                  GPIO
+                                                                                             PAP_D14_A: PAP Data14(A)
+                                                                                             SPDIF_A
+                                                                                             PWMCH2H(MCPWM)
+                                                                                             CAP4: Timer4 Capture
+                                                                                             TOUCH7: Touch Input Channel 7
+                                                                                             LCD_D1_B: LCD Data1(B)
+                                                                                             SENSOR0_D6_B: Sensor0 Data6(B)
+                                                                                             SENSOR1_D1_A: Sensor1 Data1(A)
+                                                                                             SD0_DAT2D: SD0 Data2(D)
+                                                                                             EMI_D5: EMI Data5
+10            PC6                I/O        24/16/8/2.4                  GPIO                PAP_D13_A: PAP Data13(A)
+                                                                                             ALNK0_DAT3A: Audio Link0 Data3(A)
+                                                                                             ALNK1_DAT3A: Audio Link1 Data3(A)
+                                                                                             TMR3CK(MCPWM)
+                                                                                             PWM5: Timer5 PWM Output
+                                                                                             TOUCH6: Touch Input Channel 6
+                                                                                             LCD_D2_B: LCD Data2(B)
+                                                                                             SENSOR0_D5_B: Sensor0 Data5(B)
+                                                                                             SENSOR1_D2_A: Sensor1 Data2(A)
+                                                                                             SD0_DAT3D: SD0 Data3(D)
+                                                                                             EMI_D4: EMI Data4
+                                                                                             PAP_D12_A: PAP Data12(A)
+11            PC5                I/O        24/16/8/2.4                  GPIO                ALNK0_DAT2A: Audio Link0 Data2(A)
+                                                                                             ALNK1_DAT2A: Audio Link1 Data2(A)
+                                                                                             SPI0_CSB: SPI0 Chip Select(B)
+                                                                                             SD1_DAT3B: SD1 Data3(B)
+                                                                                             TMR2CK(MCPWM)
+                                                                                             PWM4: Timer4 PWM Output
+                                                                                             TOUCH5: Touch Input Channel 5
+                                                                            6
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_D3_B: LCD Data3(B)
+                                                                                             SENSOR0_D4_B: Sensor0 Data4(B)
+                                                                                             SENSOR1_D3_A: Sensor1 Data3(A)
+                                                                                             UART1_RXB: Uart1 Data In(B)
+                                                                                             EMI_D3: EMI Data3
+                                                                                             PAP_D11_A: PAP Data11(A)
+12            PC4                I/O        24/16/8/2.4                  GPIO                ALNK0_DAT1A: Audio Link0 Data1(A)
+                                                                                             ALNK1_DAT1A: Audio Link1 Data1(A)
+                                                                                             SPI0_DOB(0): SPI0 Data Out(B)
+                                                                                             SD1_DAT2B: SD1 Data2(B)
+                                                                                             FPIN7(MCPWM)
+                                                                                             TMR5: Timer5 Clock In
+                                                                                             TOUCH4: Touch Input Channel 4
+                                                                                             LCD_D4_B: LCD Data4(B)
+                                                                                             SENSOR0_D3_B: Sensor0 Data3(B)
+                                                                                             SENSOR1_D4_A: Sensor1 Data4(A)
+                                                                                             UART1_TXB: Uart1 Data Out(B)
+                                                                                             EMI_D2: EMI Data2
+                                                                                             PAP_D10_A: PAP Data10(A)
+13            PC3                I/O        24/16/8/2.4                  GPIO                ALNK0_DAT0A: Audio Link0 Data0(A)
+                                                                                             ALNK1_DAT0A: Audio Link1 Data0(A)
+                                                                                             SPI0_CLKB: SPI0 Clock(B)
+                                                                                             SD1_DAT1B: SD1 Data1(B)
+                                                                                             FPIN6(MCPWM)
+                                                                                             TMR4: Timer4 Clock In
+                                                                                             TOUCH3: Touch Input Channel 3
+                                                                                             LCD_D5_B: LCD Data5(B)
+                                                                                             SENSOR0_D2_B: Sensor0 Data2(B)
+                                                                                             SENSOR1_D5_A: Sensor1 Data5(A)
+                                                                                             IIC_SDA_C: IIC SDA(C)
+                                                                                             EMI_D1: EMI Data1
+                                                                                             PAP_D9_A: PAP Data9(A)
+                                                                                             ALNK0_LRCKA: Audio Link0 Word
+14            PC2                I/O        24/16/8/2.4                  GPIO                Select(A)
+                                                                                             ALNK1_LRCKA: Audio Link1 Word
+                                                                                             Select(A)
+                                                                                             SPI0_DAT3B(3): SPI0 Data3 In(B)
+                                                                                             SD1_DAT0B: SD1 Data0(B)
+                                                                                             PWMCH4L(MCPWM)
+                                                                                             CAP1: Timer1 Capture
+                                                                                             TOUCH2: Touch Input Channel 2
+
+                                                                            7
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_D6_B: LCD Data6(B)
+                                                                                             SENSOR0_D1_B: Sensor0 Data1(B)
+                                                                                             SENSOR1_D6_A: Sensor1 Data6(A)
+                                                                                             IIC_SCL_C: IIC SCL(C)
+                                                                                             EMI_D0: EMI Data0
+                                                                                             PAP_D8_A: PAP Data8(A)
+                                                                                             ALNK0_SCLKA: Audio Link0 Serial
+                                                                                             Clock(A)
+15            PC1                I/O        24/16/8/2.4                  GPIO
+                                                                                             ALNK1_SCLKA: Audio Link1 Serial
+                                                                                             Clock(A)
+                                                                                             SPI0_DAT2B(2): SPI0 Data2 In(B)
+                                                                                             SD1_CLKB: SD1 Clock(B)
+                                                                                             ADC7: ADC Channel 7
+                                                                                             PWM1: Timer1 PWM Output
+                                                                                             Wakeup11: Port Wakeup 11
+                                                                                             TOUCH1: Touch Input Channel 1
+                                                                                             LCD_D7_B: LCD Data7(B)
+                                                                                             SENSOR0_D0_B: Sensor0 Data0(B)
+                                                                                             SENSOR1_D7_A: Sensor1 Data7(A)
+                                                                                             CLKOUT0: Clock Out0
+                                                                                             PAP_RD_B: PAP Read(B)
+                                                                                             ALNK0_MCKA: Audio Link0 Master
+                                                                                             Clock(A)
+16            PC0                I/O        24/16/8/2.4                  GPIO                ALNK1_MCKA: Audio Link1 Master
+                                                                                             Clock(A)
+                                                                                             SPI0_DIB(1): SPI0 Data In(B)
+                                                                                             SD1_CMDB: SD1 CMD(B)
+                                                                                             ADC6: ADC Channel 6
+                                                                                             PWMCH4H(MCPWM)
+                                                                                             Wakeup10: Port Wakeup 10
+                                                                                             TOUCH0: Touch Input Channel 0
+                                                                                             UART1_RTS:Uart1 Receive Bit Stream
+                                                                                             Control
+                                                                                             SD0_CLKA: SD0 Clock(A)
+                                                                                             SPI1_DOA: SPI1 Data Out(A)
+17            PB7                I/O        24/16/8/2.4                  GPIO
+                                                                                             UART2_RXC: Uart2 Data In(C)
+                                                                                             ADC5: ADC Channel 5
+                                                                                             PWMCH7L(MCPWM)
+                                                                                             SDTAP_DATC
+
+
+
+
+                                                                            8
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             UART1_CTS:Uart1 Transmit Bit Stream
+                                                                                             Control
+                                                                                             SD0_CMDA: SD0 CMD(A)
+                                                                                             SPI1_CLKA: SPI1 Clock(A)
+18            PB6                I/O        24/16/8/2.4                  GPIO                UART2_TXC: Uart2 Data Out(C)
+                                                                                             ADC4: ADC Channel 4
+                                                                                             PWMCH7H(MCPWM)
+                                                                                             Wakeup9: Port Wakeup 9
+                                                                                             SDTAP_CLKC
+                                                                                             PLNK0_DAT1: PLNK0 Data1
+                                                                                             SD0_DAT0A: SD0 Data0(A)
+                                                                                             PLNK1_DAT1: PLNK1 Data1
+19            PB5                I/O               8                     GPIO
+                                                                                             SPI1_DIA: SPI1 Data In(A)
+                                                                                             FPIN2(MCPWM)
+                                                                                             CAP0: Timer0 Capture
+                                                                                             SD0_DAT1A: SD0 Data1(A)
+                                                                                             PLNK1_SCLK: PLNK1 Serial Clock
+20            PB4                I/O               8                     GPIO                UART1_RXC: Uart1 Data In(C)
+                                                                                             FPIN1(MCPWM)
+                                                                                             TMR2: Timer2 Clock In
+                                                                                             PLNK0_SCLK: PLNK0 Serial Clock
+                                                                                             SD0_DAT2A: SD0 Data2(A)
+21            PB3                I/O               8                     GPIO
+                                                                                             UART1_TXC: Uart1 Data Out(C)
+                                                                                             PWMCH6L(MCPWM)
+                                                                                             PLNK0_DAT0: PLNK0 Data0
+                                                                                             SD0_DAT3A: SD0 Data3(A)
+                                                                                             PLNK1_DAT0: PLNK1 Data0
+22            PB2                I/O               8                     GPIO
+                                                                                             UART0_RXB: Uart0 Data In(B)
+                                                                                             PWMCH6H(MCPWM)
+                                                                                             CAP2: Timer2 Capture
+23            PB8                I/O        24/16/8/2.4                  GPIO                SDGAT: SD Power Gate
+24          DVDD                  P                 /            Core Power 1.2V             -
+                                                                                             SPI0_DOA(0): SPI0 Data Out(A)
+25            PD5                I/O        24/16/8/2.4                  GPIO
+                                                                                             SFC_DOA(0): SFC Data Out(A)
+                                                                                             SPI0_CLKA: SPI0 Clock(A)
+26            PD4                I/O        24/16/8/2.4                  GPIO
+                                                                                             SFC_CLKA: SFC Clock(A)
+                                                                                             SPI0_DAT3A(3): SPI0 Data3 In(A)
+27            PD3                I/O        24/16/8/2.4                  GPIO
+                                                                                             SFC_DAT3A(3): SFC Data3 In(A)
+28            PD6                I/O        24/16/8/2.4                  GPIO                SFGAT: Flash Power Gate
+                                                                                             SPI0_DAT2A(2): SPI0 Data2 In(A)
+29            PD2                I/O        24/16/8/2.4                  GPIO                SFC_DAT2A(2): SFC Data2 In(A)
+                                                                                             TMR3: Timer3 Clock In
+
+                                                                            9
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             SPI0_DIA(1): SPI0 Data In(A)
+30            PD1                I/O        24/16/8/2.4                  GPIO
+                                                                                             SFC_DIA(1): SFC Data In(A)
+                                                                        GPIO                 SPI0_CSA: SPI0 Chip Select(A)
+31            PD0                I/O        24/16/8/2.4
+                                                                       (pull up)             SFC_CSA: SFC Chip Select(A)
+                                                                                             ISP_DO
+                                                                                             UART0_TXB: Uart0 Data Out(B)
+                                                                        GPIO                 ADC3: ADC Channel 3
+32            PB1                I/O        24/16/8/2.4
+                                                                       (pull up)             Long Press reset
+                                                                                             TMR1: Timer1 Clock In
+                                                                                             Wakeup8: Port Wakeup 8
+33            PB0                I/O            16/2.4                   GPIO                LVD
+                                                                   USB Negative
+34        HUSBDM                 I/O              10                                         -
+                                                                      Data
+                                                                   USB Positive
+35        HUSBDP                 I/O              10                                         -
+                                                                      Data
+36            PR1                I/O            16/2.4                   GPIO                OSC32KO
+37            PR0                I/O            16/2.4                   GPIO                OSC32KI
+38      RTCVDD33                  P                 /            RTC Power 3.3V              -
+39       DCVDD14                  P                 /            Core Power 1.4V             -
+40           VBAT                 P                 /               LDO Power                -
+                                                                      DC-DC
+41             SW                 P                 /                                        -
+                                                                     Switch Pin
+42           PGND                 P                 /              PMU Ground                -
+                                                                                             UART1_RXD: Uart1 Data In(D)
+                                                                                             ISP_DI_A
+                                                                   USB Negative
+                                                                                             SPI2_DOB: SPI2 Data Out(B)
+43        FUSBDM                 I/O              10                   Data
+                                                                                             IIC_SDA_A: IIC SDA(A)
+                                                                    (pull down)
+                                                                                             ADC12: ADC Channel 12
+                                                                                             SDTAP_DATB
+                                                                                             UART1_TXD: Uart1 Data Out(D)
+                                                                                             ISP_CLK_A
+                                                                   USB Positive
+                                                                                             SPI2_CLKB: SPI2 Clock(B)
+44         FUSBDP                I/O              10                   Data
+                                                                                             IIC_SCL_A: IIC SCL(A)
+                                                                    (pull down)
+                                                                                             ADC13: ADC Channel 13
+                                                                                             SDTAP_CLKB
+45          IOVDD                 P                 /             IO Power 3.3V              -
+
+
+
+
+                                                                           10
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_SYNC1_A:
+                                                                                             LCD Synchronization1(A)
+                                                                                             SENSOR0_SYNC1_A:
+                                                                                             Sensor0 Synchronization1(A)
+46            PA10               I/O        24/16/8/2.4                  GPIO                SD0_DAT1B: SD0 Data1(B)
+                                                                                             ALNK0_DAT3B1: Audio Link0 Data3(B1)
+                                                                                             ALNK1_DAT3B1: Audio Link1 Data3(B1)
+                                                                                             ADC2: ADC Channel 2
+                                                                                             TMR7CK(MCPWM)
+                                                                                             LCD_SYNC0_A:
+                                                                                             LCD Synchronization0(A)
+                                                                                             SENSOR0_SYNC0_A:
+                                                                                             Sensor0 Synchronization0(A)
+47            PA9                I/O        24/16/8/2.4                  GPIO
+                                                                                             SD0_DAT0B: SD0 Data0(B)
+                                                                                             ALNK0_DAT2B1: Audio Link0 Data2(B1)
+                                                                                             ALNK1_DAT2B1: Audio Link1 Data2(B1)
+                                                                                             TMR6CK(MCPWM)
+                                                                                             LCD_CLK_A: LCD Clock(A)
+                                                                                             SENSOR0_CLK_A: Sensor0 Clock(A)
+                                                                                             IIC_SDA_B: IIC SDA(B)
+                                                                                             SD0_CLKB: SD0 Clock(B)
+                                                                                             ALNK0_DAT1B1: Audio Link0 Data1(B1)
+48            PA8                I/O        24/16/8/2.4                  GPIO                ALNK1_DAT1B1: Audio Link1 Data1(B1)
+                                                                                             SPDIF_D
+                                                                                             ADC1: ADC Channel 1
+                                                                                             PWMCH1L(MCPWM)
+                                                                                             Wakeup4: Port Wakeup 4
+                                                                                             SDTAP_DATD
+                                                                                             LCD_D0_A: LCD Data0(A)
+                                                                                             SENSOR0_D7_A: Sensor0 Data7(A)
+                                                                                             IIC_SCL_B: IIC SCL(B)
+                                                                                             SD0_CMDB: SD0 CMD(B)
+                                                                                             ALNK0_DAT0B1: Audio Link0 Data0(B1)
+                                                                                             ALNK1_DAT0B1: Audio Link1 Data0(B1)
+49            PA7                I/O        24/16/8/2.4                  GPIO
+                                                                                             SPDIF_C
+                                                                                             ADC0: ADC Channel 0
+                                                                                             PWMCH1H(MCPWM)
+                                                                                             TMR0: Timer0 Clock In
+                                                                                             Wakeup3: Port Wakeup 3
+                                                                                             SDTAP_CLKD
+
+
+
+
+                                                                           11
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_D1_A: LCD Data1(A)
+                                                                                             SENSOR0_D6_A: Sensor0 Data6(A)
+                                                                                             UART0_RXA: Uart0 Data In(A)
+                                                                                             SD0_DAT3B: SD0 Data3(B)
+50            PA6                I/O        24/16/8/2.4                  GPIO                ALNK0_LRCKB1: Audio Link0 Word
+                                                                                             Select (B1)
+                                                                                             ALNK1_LRCKB1: Audio Link1 Word
+                                                                                             Select(B1)
+                                                                                             FPIN0(MCPWM)
+                                                                                             LCD_D2_A: LCD Data2(A)
+                                                                                             SENSOR0_D5_A: Sensor0 Data5(A)
+                                                                                             UART0_TXA: Uart0 Data Out(A)
+                                                                                             SD0_DAT2B: SD0 Data2(B)
+                                                                                             AMUX2: Simulator Channel 2
+51            PA5                I/O        24/16/8/2.4                  GPIO
+                                                                                             ALNK0_SCLKB1: Audio Link0 Serial
+                                                                                             Clock(B1)
+                                                                                             ALNK1_SCLKB1: Audio Link1 Serial
+                                                                                             Clock(B1)
+                                                                                             CAP3: Timer3 Capture
+                                                                                             LCD_D3_A: LCD Data3(A)
+                                                                                             SENSOR0_D4_A: Sensor0 Data4(A)
+                                                                                             CLKOUT1: Clock Out1
+                                                                                             SPI2_DOC: SPI2 Data Out(C)
+                                                                                             MIC2N: MIC2 N Channel
+52            PA4                I/O        24/16/8/2.4                  GPIO                ALNK0_MCKB1: Audio Link0 Master
+                                                                                             Clock(B1)
+                                                                                             ALNK1_MCKB1: Audio Link1 Master
+                                                                                             Clock(B1)
+                                                                                             UART0_RXC: Uart0 Data In(C)
+                                                                                             PWMCH0L(MCPWM)
+                                                                                             LCD_D4_A: LCD Data4(A)
+                                                                                             SENSOR0_D3_A: Sensor0 Data3(A)
+                                                                                             SPI2_CLKC: SPI2 Clock(C)
+53            PA3                I/O        24/16/8/2.4                  GPIO
+                                                                                             MIC2P: MIC2 P Channel
+                                                                                             UART0_TXC: Uart0 Data Out(C)
+                                                                                             PWMCH0H(MCPWM)
+                                                                                             LCD_D5_A: LCD Data5(A)
+                                                                                             SENSOR0_D2_A: Sensor0 Data2(A)
+54            PA2                I/O        24/16/8/2.4                  GPIO                SPI2_DIC: SPI2 Data In(C)
+                                                                                             MIC0P: MIC0 P Channel
+                                                                                             TMR0CK(MCPWM)
+
+
+
+                                                                           12
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             LCD_D6_A: LCD Data6(A)
+                                                                                             SENSOR0_D1_A: Sensor0 Data1(A)
+55            PA1                I/O        24/16/8/2.4                  GPIO
+                                                                                             MIC0N: MIC0 N Channel
+                                                                                             PWM0: Timer0 PWM Output
+                                                                                             LCD_D7_A: LCD Data7(A)
+                                                                                             SENSOR0_D0_A: Sensor0 Data0(A)
+56            PA0                I/O        24/16/8/2.4                  GPIO                AMUX0: Simulator Channel 0
+                                                                                             TMR1CK(MCPWM)
+                                                                                             Wakeup2: Port Wakeup 2
+57             NC                  /                /                        /               -
+                                                                        DAC
+58           DACL                 O                 /                                        -
+                                                                    Left Channel
+59             NC                  /                /                        /               -
+                                                                       DAC
+60          DACR                  O                 /                                        -
+                                                                   Right Channel
+61        DACVDD                  P                 /               DAC Power                -
+62           VCM                  P                 /                    VCM                 -
+63          HPVSS                 P                 /              Audio Ground              -
+64         AHVDD                  P                 /               Audio Power              -
+65            PH9                I/O        24/16/8/2.4                  GPIO                MIC1P: MIC1 P Channel
+66            PH8                I/O        24/16/8/2.4                  GPIO                MIC1N: MIC1 N Channel
+                                                                                             AMUX1: Simulator Channel 1
+                                                                                             UART1_RXA: Uart1 Data In(A)
+                                                                                             EMI_D23: EMI Data23
+67            PH7                I/O        24/16/8/2.4                  GPIO                PAP_D7_AB: PAP Data7(AB)
+                                                                                             SD1_CLKA: SD1 Clock(A)
+                                                                                             PWMCH5L(MCPWM)
+                                                                                             Wakeup13: Port Wakeup 13
+                                                                                             MIC3P: MIC3 P Channel
+                                                                                             SENSOR1_D2_B: Sensor1 Data2(B)
+                                                                                             UART1_TXA: Uart1 Data Out(A)
+                                                                                             EMI_D22: EMI Data22
+68            PH6                I/O        24/16/8/2.4                  GPIO
+                                                                                             PAP_D6_AB: PAP Data6(AB)
+                                                                                             SD1_CMDA: SD1 CMD(A)
+                                                                                             FPIN3(MCPWM)
+                                                                                             PWM2: Timer2 PWM Output
+
+
+
+
+                                                                           13
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             MIC3N: MIC3 N Channel
+                                                                                             SENSOR1_D3_B: Sensor1 Data3(B)
+                                                                                             SD0_DAT3C: SD0 Data3(C)
+69            PH5                I/O        24/16/8/2.4                  GPIO                EMI_D21: EMI Data21
+                                                                                             PAP_D5_AB: PAP Data5(AB)
+                                                                                             SD1_DAT0A: SD1 Data0(A)
+                                                                                             FPIN5(MCPWM)
+                                                                                             AMUX3: Simulator Channel 3
+                                                                                             SENSOR1_CLK_B: Sensor1 Clock(B)
+                                                                                             SD0_DAT2C: SD0 Data2(C)
+70            PH4                I/O        24/16/8/2.4                  GPIO                EMI_D20: EMI Data20
+                                                                                             PAP_D4_AB: PAP Data4(AB)
+                                                                                             SD1_DAT1A: SD1 Data1(A)
+                                                                                             FPIN4(MCPWM)
+                                                                                             LCD_SYNC2_A/B:
+                                                                                             LCD Synchronization2(A/B)
+                                                                                             SENSOR1_D0_B: Sensor1 Data0(B)
+                                                                                             SD0_DAT1C: SD0 Data1(C)
+                                                                                             EMI_D19: EMI Data19
+71            PH3                I/O        24/16/8/2.4                  GPIO                PAP_D3_AB: PAP Data3(AB)
+                                                                                             UART2_RXA: Uart2 Data In(A)
+                                                                                             SD1_DAT2A: SD1 Data2(A)
+                                                                                             ADC11: ADC Channel 11
+                                                                                             PWMCH5H(MCPWM)
+                                                                                             TOUCH14: Touch Input Channel 14
+                                                                                             SENSOR1_D1_B: Sensor1 Data1(B)
+                                                                                             SD0_CLKC: SD0 Clock(C)
+                                                                                             EMI_D18: EMI Data18
+                                                                                             PAP_D2_AB: PAP Data2(AB)
+72            PH2                I/O        24/16/8/2.4                  GPIO
+                                                                                             SPI2_DIA: SPI2 Data In(A)
+                                                                                             UART2_TXA: Uart2 Data Out(A)
+                                                                                             SD1_DAT3A: SD1 Data3(A)
+                                                                                             TOUCH13: Touch Input Channel 13
+                                                                                             IIC_SDA_D: IIC SDA(D)
+                                                                                             SENSOR1_SYNC1_B:
+                                                                                             Sensor1 Synchronization1(B)
+                                                                                             SD0_CMDC: SD0 CMD(C)
+                                                                                             EMI_D17: EMI Data17
+73            PH1                I/O        24/16/8/2.4                  GPIO
+                                                                                             PAP_D1_AB: PAP Data1(AB)
+                                                                                             SPI2_DOA: SPI2 Data Out(A)
+                                                                                             UART0_RXD: Uart0 Data In(D)
+                                                                                             PWMCH3L(MCPWM)
+                                                                                             TOUCH12: Touch Input Channel 12
+                                                                           14
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+ http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+PIN                              I/O            Drive
+             Name                                                     Function                                   Other Function
+NO.                             Type            (mA)
+                                                                                             IIC_SCL_D: IIC SCL(D)
+                                                                                             SENSOR1_SYNC0_B:
+                                                                                             Sensor1 Synchronization0(B)
+                                                                                             SD0_DAT0C: SD0 Data0(C)
+                                                                                             EMI_D16: EMI Data16
+                                                                                             PAP_D0_AB: PAP Data0(AB)
+74            PH0                I/O        24/16/8/2.4                  GPIO
+                                                                                             SPI2_CLKA: SPI2 Clock(A)
+                                                                                             UART0_TXD: Uart0 Data Out(D)
+                                                                                             ADC10: ADC Channel 10
+                                                                                             PWMCH3H(MCPWM)
+                                                                                             Wakeup12: Port Wakeup 12
+                                                                                             TOUCH11: Touch Input Channel 11
+75       WFVDD14                  P                 /             RF Power 1.4V              -
+76      WFVDD33A                  P                 /             RF Power 3.3V              -
+         PAD                      P                 /                     VSS                -
+
+
+
+
+                                                                           15
+ Confidential
+ The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+ prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+2. Electrical Characteristics
+
+2.1 Absolute Maximum Ratings
+
+                                                                     Table 2-1
+           Symbol                                    Parameter                                     Min                Max              Unit
+             Tamb           Ambient Temperature                                                     -40                +85               °C
+              Tstg          Storage temperature                                                     -65               +150               °C
+            VBAT            Supply Voltage                                                          -0.3               5.5               V
+         RTCVDD33           RTC Power Voltage                                                       -0.3               3.5               V
+        WFVDD33A            RF Power 3.3V Voltage                                                   -0.3               3.5               V
+           AHVDD            Audio Power Voltage                                                     -0.3               3.5               V
+         WFVDD14            RF Power 1.4V Voltage                                                   -0.3               1.55              V
+             V3.3IO         3.3V IO Input Voltage                                                   -0.3          IOVDD+0.3              V
+
+
+
+2.2 PMU Characteristics
+
+                                                                     Table 2-2
+            Symbol             Parameter           Min         Typ       Max         Unit                    Test Conditions
+            VBAT             Voltage Input          2.2        3.7        5.5         V                                _
+            IOVDD           Voltage output          2.1        3.3        3.5         V           LDO5V = 5V, 200mA loading
+                                                                                                  LDO mode: 70mA loading
+          DCVDD14           Voltage output          1.2        1.4        1.55        V
+                                                                                                  DC-DC mode: 120mA loading
+         RTCVDD33            Voltage input          2.2        3.0        3.5         V                                _
+            DVDD            Voltage output         0.87        1.2        1.32        V           LDO5V=5V, 100mA loading
+        WFVDD33A             Voltage Input          2.1        3.3        3.5         V                                _
+           AHVDD             Voltage Input          2.1        3.3        3.5         V                                _
+          WFVDD14            Voltage Input          1.2        1.4        1.55        V                                _
+
+
+
+
+                                                                          16
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+2.3 IO Input/Output Electrical Logical Characteristics
+
+                                                                     Table 2-3
+        IO input characteristics
+         Symbol         Parameter                       Min           Typ               Max              Unit           Test Conditions
+                          Low-Level Input
+            VIL                                         -0.3            _          0.3* IOVDD              V             IOVDD = 3.3V
+                              Voltage
+                          High-Level Input              0.7*
+            VIH                                                         _          IOVDD+0.3               V             IOVDD = 3.3V
+                              Voltage                 IOVDD
+        IO output characteristics
+                         Low-Level Output
+            VOL                                           _             _               0.33               V             IOVDD = 3.3V
+                              Voltage
+                         High-Level Output
+            VOH                                          2.7            _                 _                V             IOVDD = 3.3V
+                              Voltage
+
+
+
+
+2.4 Internal Resistor Characteristics
+
+                                                                     Table 2-4
+                                                                   Internal             Internal
+                              General
+             Port                             High Drive           Pull-Up             Pull-Down                       Comment
+                              Output
+                                                                   Resistor             Resistor
+         PA,PC,PD,
+            PH,
+                                8mA              24mA                 10K                  10K
+          PB1,PB6,
+          PB7,PB8                                                                                          1.PB1&PD0 default pull up
+              PB0              2.4mA             16mA                 10K                  10K             2.FUSBDM & FUSBDP
+                                                                                                              default pull down
+          PB2,PB3,
+                                8mA                 _                 10K                  10K             3. Internal pull-up/pull-down
+          PB4,PB5
+                                                                                                           resistance | accuracy ±20%
+           PR0,PR1             2.4mA             16mA                 10K                  10K
+          FUSBDP
+                               10mA                 _                1.5K                  15K
+          FUSBDM
+
+
+
+
+                                                                            17
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+2.5 DAC Characteristics
+
+                                                                     Table 2-5
+                    Parameter                         Min              Typ             Max             Unit            Test Conditions
+              Frequency Response                       20               _               20K             Hz
+                      THD+N                            _               -72                _             dB                1KHz/0dB
+                         S/N                           _                99                _             dB             10Kohm loading
+                     Crosstalk                         _               -90                _             dB        With A-Weighted Filter
+                  Output Swing                         _               0.9                _           Vrms
+                                                                                                                         1KHz/-60dB
+                 Dynamic Range                         _                93                _             dB             10Kohm loading
+                                                                                                                  With A-Weighted Filter
+               DAC Output Power                        15               _                 _            mW               32ohm loading
+
+
+
+2.6 ADC Characteristics
+
+                                                                     Table 2-6
+                    Parameter                         Min              Typ             Max             Unit            Test Conditions
+                                                                                                                         1KHz/-60dB
+                 Dynamic Range                         _                87                _             dB             10Kohm loading
+                                                                                                                  With A-Weighted Filter
+                         S/N                           _                90                _             dB                1KHz/0dB
+                      THD+N                            _               -72                _             dB             10Kohm loading
+                     Crosstalk                         _               -80                _             dB        With A-Weighted Filter
+
+
+
+
+                                                                            18
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+3. Package Information
+
+3.1 QFN76(9mm*9mm)
+
+
+
+
+                                          Figure 3-1 AC7916A_QFN76 Package
+
+
+
+
+                                                                          19
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+4. Package Type Specification
+
+
+
+
+①Represents different chips (different packages or bindings)
+②Represents different memory sizes
+   0: No memory
+   2: 2Mbit Flash
+   4: 4Mbit Flash
+   8: 8Mbit Flash
+   6: 16Mbit Flash
+   3: 32Mbit Flash
+   5: 64Mbit Flash
+   7: 128Mbit Flash
+   A: 1Mx16 SDRAM
+   B: 4Mx16 SDRAM
+   C: 16M bit PSRAM
+   D: 64M bit PSRAM
+
+
+
+
+                                                                          20
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+http：//www.yunthinker.com                 QQ：371116160                                                                         AC7916A Datasheet
+
+
+
+
+5. Revision History
+        Date               Revision                                                      Description
+    2021.09.03                V1.0            Initial Release
+
+
+
+
+                                                                          21
+Confidential
+The information contained herein is the exclusive property of JIELI and shall not be distributed, reproduced, or disclosed in whole or in part without
+prior written permission of JIELI.
+

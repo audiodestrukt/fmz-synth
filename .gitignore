@@ -1,0 +1,12 @@
+node_modules/
+pcb/dist/
+pcb/route-evals/
+pcb/build/*
+!pcb/build/base.kicad_pcb
+!pcb/build/base.kicad_pro
+pcb/*.kicad_prl
+pcb/*.drc.json
+pcb/fp-info-cache
+__pycache__/
+*.pyc
+pcb/.tscircuit/

@@ -1,0 +1,42 @@
+Qty,Designators,Description,Package,LCSC,Notes
+13,C1 C3 C6 C7 C9 C11 C12 C14 C15 C16 C17 C29 C30,capacitor 1uF,0402,C52923,
+11,C2 C4 C5 C8 C10 C13 C23 C24 C25 C26 C32,capacitor 10uF,0603,C5137565,
+1,C18,capacitor 4.7uF,0603,C2936640,
+5,C19 C31 C33 C34 C35,capacitor 100nF,0402,C1525,
+1,C20,capacitor 10pF,0402,C782046,
+2,C21 C22,"antenna matching shunt, not fitted",0402,,DNP
+2,C27 C28,capacitor 10uF,0805,C15850,
+56,D1 DEN0A DEN0B DEN1A DEN1B DEN2A DEN2B DEN3A DEN3B DEN4A DEN4B DEN5A DEN5B DEN6A DEN6B DSB0 DSB1 DSB2 DSB3 DSB4 DSB5 DSB6 DSB7 DSB8 DSB9 DSB10 DSB11 DSB12 DSB13 DSK0 DSK1 DSK2 DSK3 DSK4 DSK5 DSK6 DSK7 DSK8 DSK9 DSK10 DSK11 DSK12 DSK13 DSK14 DSK15 DSK16 DSK17 DSK18 DSK19 DSK20 DSK21 DSK22 DSK23 DSK24 DSK25 DSK26,1N4148WS switching diode,SOD-323,C2128,
+7,EN0 EN1 EN2 EN3 EN4 EN5 EN6,"EC11 rotary encoder, no switch",through-hole,C470742,check shaft length against the panel
+1,F1,0.5 A resettable fuse,1206,C106264,
+1,J1,u.FL antenna connector,SMD,C88374,
+1,J2,"USB-C receptacle, 16-pin",SMD,C165948,
+1,J3,"USB-A receptacle, right angle",through-hole,C456018,
+4,J4 J5 J6 J7,PJ-320D 3.5 mm TRRS jack,SMD,C431535,verify tip/ring pin order against the part in hand before ordering
+1,J8,"female header 1x8, 2.54 mm",through-hole,,hand-solder; any 2.54 mm socket strip
+2,J9 J10,"female header 1x10, 2.54 mm",through-hole,,hand-solder; any 2.54 mm socket strip
+1,L1,"10 uH power inductor, 4x4x3 mm",SMD 4030,C2849472,
+2,Q1 Q2,"AO3401A P-MOSFET, 30 V 4 A",SOT-23,C347476,
+3,R1 R2 R10,resistor 0 ohm 1%,0402,C17168,
+1,R3,resistor 4.7 ohm 1%,0402,C137962,
+1,R4,resistor 1 ohm 1%,0402,C4346165,
+3,R5 R6 R23,resistor 10k ohm 1%,0402,C25744,
+2,R7 R8,resistor 5.1k ohm 1%,0402,C25905,
+3,R9 R15 R16,resistor 100k ohm 1%,0402,C25741,
+2,R11 R12,resistor 100 ohm 1%,0402,C25076,
+2,R13 R14,resistor 47k ohm 1%,0402,C25792,
+2,R17 R18,resistor 1k ohm 1%,0402,C11702,
+1,R19,resistor 10 ohm 1%,0402,C25077,
+1,R20,resistor 33 ohm 1%,0402,C25105,
+1,R21,resistor 220 ohm 1%,0402,C25091,
+1,R22,resistor 4.7k ohm 1%,0402,C25900,
+1,RV1,RK09K 10k potentiometer,through-hole,C202373,
+42,SB0 SB1 SB2 SB3 SB4 SB5 SB6 SB7 SB8 SB9 SB10 SB11 SB12 SB13 SK0 SK1 SK2 SK3 SK4 SK5 SK6 SK7 SK8 SK9 SK10 SK11 SK12 SK13 SK14 SK15 SK16 SK17 SK18 SK19 SK20 SK21 SK22 SK23 SK24 SK25 SK26 SW_RST,"TS-1187A tact switch, 5.1x5.1 mm",SMD,C318884,
+1,SW_PWR,"MSK12C02 slide switch, SPDT",SMD,C431540,
+1,U1,"JieLi AC7916A Wi-Fi/BT audio SoC, in-package SDRAM",QFN-76 9x9 0.4mm,,CONSIGNED: not stocked at JLCPCB/LCSC; buy from a JieLi distributor and confirm the SDRAM suffix
+1,U2,W25Q128JVSIQ 16 MB SPI NOR flash,SOIC-8 208mil,C97521,
+2,U3 U5,USBLC6-2SC6 USB ESD protection,SOT-23-6,C7519,
+1,U4,"AMS1117-3.3 LDO, 1 A",SOT-223,C6186,
+1,U6,H11L1 Schmitt optocoupler,SMD-6,C78589,
+2,U7 U8,74HC595D shift register,SOIC-16,C5947,
+1,Y1,"24 MHz crystal, 12 pF, 10 ppm",SMD 3225,C5122304,
