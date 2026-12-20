@@ -40,3 +40,8 @@ Known limits of this first route (fix by hand in KiCad before ordering): about 5
 0.15 mm wide where neighbours left no room (V5 175 mm, V3V3 257 mm, IOVDD 152 mm); USB pairs are not
 length- or impedance-matched; the RF feed to the u.FL is not a controlled 50 ohm line. `scripts/route.sh`
 re-routes from scratch and moves everything, so `finish_fmz.py`'s coordinates only fit `build/base.kicad_pcb`.
+
+## License
+
+Hardware (board, schematics, CAD) is CERN-OHL-P-2.0; scripts are MIT. See `LICENSE` for what falls under
+which, and for the third-party material that is under neither.

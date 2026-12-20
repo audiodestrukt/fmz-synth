@@ -1,0 +1,19 @@
+FMZ synth is licensed in two parts. Copyright (c) 2026 Dan Newcome.
+
+Hardware: CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)
+  The board, schematics, CAD model, renders and fabrication outputs:
+  pcb/lib, pcb/sheets, pcb/index.circuit.*, pcb/fab, pcb/build, cad, build, renders, docs/schematic,
+  docs/board.png, docs/BOM.md, docs/pinmap.md.
+  Full text: LICENSES/CERN-OHL-P-2.0.txt
+
+Software: MIT License
+  Scripts and tooling: pcb/scripts, pcb/tools, pcb/rules, cad/*.py.
+  Full text: LICENSES/MIT.txt
+
+Not covered by either licence (each stays under its owner's terms):
+  docs/datasheets   JieLi datasheets and reference schematics, copyright their publisher
+  pcb/imports       part footprints imported from the JLCPCB/EasyEDA library by tscircuit
+  docs/chat         the working log of the session that produced this first version
+
+The key-matrix tables in pcb/lib/layout.ts follow the M-VAVE FM-1's layout so its firmware recompiles
+unchanged; "FM-1" and "M-VAVE" are their owner's marks and this project is not affiliated with them.
